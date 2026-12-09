@@ -1,0 +1,22 @@
+{
+  "name": "RespiteRoster \u2014 Caregiver & Respite Schedule Coordinator",
+  "short_name": "RespiteRoster",
+  "description": "Private, browser-only caregiver & respite schedule coordinator.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f6fa",
+  "theme_color": "#0f172a",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
